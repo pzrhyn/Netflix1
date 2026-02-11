@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Philippines - Watch TV Shows Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <nav class="navbar">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" class="logo" alt="Netflix">
+            <div class="nav-right">
+                <div class="lang-container">
+                    <span class="globe">🌐</span>
+                    <select class="lang-dropdown">
+                        <option>English</option>
+                    </select>
+                </div>
+                <button class="signin-btn">Sign In</button>
+            </div>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Unlimited movies, TV shows, and more</h1>
+            <p class="price-tag">Starts at ₱169. Cancel anytime.</p>
+            <p class="email-instruction">Ready to watch? Enter your email to create or restart your membership.</p>
+            <div class="email-form">
+                <input type="email" placeholder="Email address">
+                <button class="get-started">Get Started ></button>
+            </div>
+        </div>
+
+        <div class="arc-wrapper">
+            <div class="arc"></div>
+        </div>
+        <div class="hero-overlay"></div>
+    </header>
+<section class="trending-section">
+    <h1>Trending Now</h1>
+    <div class="movie-slider-container">
+        <div class="movie-slider" id="movieSlider">
+            <div class="movie-card" data-rank="1">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.CkqSrjZBZleTR3fAg3D4awHaJQ?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Squid Game">
+            </div>
+            <div class="movie-card" data-rank="2">
+                <img src="https://th.bing.com/th/id/OIP.Q6jOuztyOrfQS5hdxImqxwHaHa?w=178&h=180&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="Stranger Things">
+            </div>
+            <div class="movie-card" data-rank="3">
+                <img src="https://th.bing.com/th/id/OIP.Nkctf2ti4Gd5kd0E2aUHPAHaK_?w=123&h=182&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="The Crown">
+            </div>
+            <div class="movie-card" data-rank="4">
+                <img src="https://th.bing.com/th/id/OIP.D4d76RNSVVnHQEWxGpBFYwHaJ4?w=121&h=180&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="Money Heist">
+            </div>
+            <div class="movie-card" data-rank="5">
+                <img src="https://th.bing.com/th/id/OIP.3b3rTKOYeu9Zj_MDZXwVAgHaLH?w=115&h=180&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="Wednesday">
+            </div>
+            <div class="movie-card" data-rank="6">
+                <img src="https://www.bing.com/th/id/OIP.DnLqrGyKfPWNnhWJp58Q_gHaLH?w=160&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.4&pid=3.1&rm=2" alt="Bridgerton">
+            </div>
+            <div class="movie-card" data-rank="7">
+                <img src="https://th.bing.com/th/id/OIP.rKLAkAoq-GSOi0Z6JrExRQHaK-?w=120&h=180&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="All of Us Are Dead">
+            </div>
+            <div class="movie-card" data-rank="8">
+                <img src="https://th.bing.com/th/id/OIP.5GXMWzjvja13qo-QnUkzHwHaK-?w=121&h=180&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="The Witcher">
+            </div>
+            <div class="movie-card" data-rank="9">
+                <img src="https://www.bing.com/th/id/OIP.EUkLn8MRgu21BOnWYB0JvwHaKu?w=160&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.4&pid=3.1&rm=2" alt="Lupin">
+            </div>
+            <div class="movie-card" data-rank="10">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.1isi9O_YWlZoS4JX_WqHPgHaK-?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Elite">
+            </div>
+        </div>
+    </div>
+
+</section>
+
+    <section class="reasons-section">
+        <h2>More Reasons to Join</h2>
+        <div class="reasons-grid">
+            <div class="reason-card reason-1">
+                <h3>Enjoy on your TV</h3>
+                <p>Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, and more.</p>
+            </div>
+            <div class="reason-card reason-2">
+                <h3>Download to watch offline</h3>
+                <p>Save your favorites easily and always have something to watch.</p>
+            </div>
+            <div class="reason-card reason-3">
+                <h3>Watch everywhere</h3>
+                <p>Stream unlimited movies on your phone, tablet, laptop, and TV.</p>
+            </div>
+            <div class="reason-card reason-4">
+                <h3>Create profiles for kids</h3>
+                <p>Send kids on adventures with their favorite characters in a space made just for them.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+            <div class="faq-accordion">
+                <input type="checkbox" id="faq1" class="faq-input">
+                <label for="faq1" class="faq-label">What is Netflix? <span class="plus-icon">+</span></label>
+                <div class="faq-content">
+                    <p>Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.</p>
+                </div>
+            </div>
+
+            <div class="faq-accordion">
+                <input type="checkbox" id="faq2" class="faq-input">
+                <label for="faq2" class="faq-label">How much does Netflix cost? <span class="plus-icon">+</span></label>
+                <div class="faq-content">
+                    <p>Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₱149 to ₱549 a month. No extra costs, no contracts.</p>
+                </div>
+            </div>
+
+            <div class="faq-accordion">
+                <input type="checkbox" id="faq3" class="faq-input">
+                <label for="faq3" class="faq-label">Where can I watch? <span class="plus-icon">+</span></label>
+                <div class="faq-content">
+                    <p>Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device.</p>
+                </div>
+            </div>
+
+            <div class="faq-accordion">
+                <input type="checkbox" id="faq4" class="faq-input">
+                <label for="faq4" class="faq-label">How do I cancel? <span class="plus-icon">+</span></label>
+                <div class="faq-content">
+                    <p>Netflix is flexible. There are no pesky contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.</p>
+                </div>
+            </div>
+        </div>
+
+            <div class="faq-accordion">
+                <input type="checkbox" id="faq2" class="faq-input">
+                <label for="faq2" class="faq-label">What can I watch on Netflixs></label>
+                <div class="faq-content">
+                    <p>Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₱149 to ₱549 a month. No extra costs, no contracts.</p>
+                </div>
+            </div>
+
+        <div class="faq-footer">
+            <p>Ready to watch? Enter your email to create or restart your membership.</p>
+            <div class="email-form">
+                <input type="email" placeholder="Email address">
+                <button class="get-started">Get Started ></button>
+            </div>
+        </div>
+
+        
+    </section>
+
+    <footer class="footer">
+        <p class="footer-contact">Questions? Contact us.</p>
+        <div class="footer-links">
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Investor Relations</a></li>
+                <li><a href="#">Ways to Watch</a></li>
+                <li><a href="#">Corporate Information</a></li>
+                <li><a href="#">Only on Netflix</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Jobs</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Account</a></li>
+                <li><a href="#">Redeem Gift Cards</a></li>
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Speed Test</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Media Center</a></li>
+                <li><a href="#">Buy Gift Cards</a></li>
+                <li><a href="#">Cookie Preferences</a></li>
+                <li><a href="#">Legal Notices</a></li>
+            </ul>
+        </div>
+        <div class="lang-container footer-lang-box">
+            <span class="globe">🌐</span>
+            <select class="lang-dropdown">
+                <option>English</option>
+                <option>Filipino</option>
+            </select>
+        </div>
+        <p class="footer-country">Netflix Philippines</p>
+    </footer>
+
+</body>
+</html>
